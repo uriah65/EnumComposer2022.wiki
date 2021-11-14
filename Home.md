@@ -4,7 +4,7 @@ Enumeration Composer allows to generate and update enumeration definitions in C#
 
 To reduce pollution of the C# code with unnecessary definitions EnumComposer preserves commented enumeration values. Look-up tables could be large, and not all values can be used in the code at a moment. Commented options will be honored by EnumComposer in consecutive updates.
 
-Composer can be executed as a [console application](https://github.com/uriah65/EnumComposerConsole) or can be installed as a [Visual Studio 2017 Extension](https://marketplace.visualstudio.com/items?itemName=VictorCherniavsky.EnumComposerVSIX).
+Composer can be executed as a [console application](https://github.com/uriah65/EnumComposerConsole) or can be installed as a [Visual Studio 2022 Extension](https://marketplace.visualstudio.com/items?itemName=VictorCherniavsky.EnumComposer2022).
  
 ## Preparing C# code
 Two 'empty' attributes has to be defined elsewhere in your C# code as follows:  
